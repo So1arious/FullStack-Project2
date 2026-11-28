@@ -6,15 +6,17 @@
     <title>Algebra Test Generator</title>
     <style>
         /* Theme Colors */
+        <style>
+        /* Theme Colors */
         :root {
             --sky: #13315c;
             --pale: #0b2545;
             --blue: #2ec4b6;
             --deep: #f0f7f4;
-            --text: #ffffff;
-            --muted: #bfd7ea;
+            --text: #f4f9f9;
+            --muted: #b8d0e0;
             --line: #2a6f97;
-            --white: #f0f7f4;
+            --white: #f4f9f9;
         }
         * {
             box-sizing: border-box;
@@ -23,7 +25,7 @@
             margin: 0;
             font-family: Georgia, "Times New Roman", serif;
             line-height: 1.6;
-            background: #0b2545;
+            background: #081c36;
             color: var(--text);
         }
         button, input, select {
@@ -35,8 +37,8 @@
 
         /* Header & Logo */
         .topbar {
-            background: #40264e;
-            border-bottom: 1px solid #805d90;
+            background: #0b2545;
+            border-bottom: 1px solid var(--line);
             display: flex;
             justify-content: space-between;
             align-items: center;
@@ -55,7 +57,8 @@
             width: 49px;
             height: 49px;
             border-radius: 14px;
-            background: #704688;
+            background: #1d4e89;
+            color: #48cae4;
             font-size: 33px;
             font-weight: bold;
         }
@@ -72,8 +75,8 @@
             margin-top: 4px;
         }
         .header-tag {
-            background: #59366d;
-            border: 1px solid #9470a3;
+            background: #13315c;
+            border: 1px solid #3a86a8;
             border-radius: 25px;
             padding: 8px 15px;
             font-size: 12px;
@@ -93,34 +96,34 @@
             justify-content: space-between;
             gap: 20px;
             padding: 37px 42px;
-            background: linear-gradient(115deg, #69417e, #8a4c68);
-            border: 1px solid #a77caa;
+            background: linear-gradient(115deg, #13315c, #0f5257);
+            border: 1px solid #3a86a8;
             border-radius: 20px;
             margin-bottom: 27px;
         }
         .welcome h1 {
             font-size: clamp(27px, 3.5vw, 42px);
             line-height: 1.2;
-            color: #fff0d9;
+            color: #f0f7f4;
             margin: 11px 0;
         }
         .welcome p {
             max-width: 690px;
             margin: 0;
-            color: #ead9ed;
+            color: #d6e8f2;
         }
         .eyebrow {
             font-size: 11px;
             letter-spacing: .16em;
             font-weight: bold;
-            color: #ffd0a9;
+            color: #64dfdf;
         }
         .hero-icon {
             font-size: 31px;
             white-space: nowrap;
-            color: #ffd0a9;
-            background: #50305f99;
-            border: 1px solid #b58ac4;
+            color: #64dfdf;
+            background: #0b254599;
+            border: 1px solid #48cae4;
             padding: 20px 25px;
             border-radius: 18px;
         }
@@ -130,7 +133,7 @@
             display: flex;
             flex-wrap: wrap;
             gap: 12px;
-            border-bottom: 1px solid #805d90;
+            border-bottom: 1px solid var(--line);
             padding: 0 4px 13px;
             margin-bottom: 22px;
         }
@@ -139,16 +142,16 @@
             border-radius: 10px;
             padding: 12px 20px;
             background: transparent;
-            color: #ead9ed;
+            color: #d6e8f2;
             font-weight: bold;
         }
         .tab:hover {
-            background: #59366d;
+            background: #13315c;
         }
         .tab.active {
-            background: #ffc397;
-            color: #44234f;
-            border-color: #ffc397;
+            background: #2ec4b6;
+            color: #061a2e;
+            border-color: #2ec4b6;
         }
         .tab-panel {
             display: none;
@@ -164,11 +167,11 @@
 
         /* Cards & Form Controls */
         .card {
-            background: #482d58;
+            background: #0e2a4d;
             border: 1px solid var(--line);
             border-radius: 18px;
             padding: 29px;
-            box-shadow: 0 5px 24px #21132940;
+            box-shadow: 0 5px 24px #04101f55;
         }
         .section-heading {
             display: flex;
@@ -181,8 +184,8 @@
             place-items: center;
             min-width: 43px;
             height: 43px;
-            background: #704688;
-            color: #ffe0ba;
+            background: #1d4e89;
+            color: #80ffdb;
             border-radius: 12px;
             font-weight: bold;
         }
@@ -201,21 +204,21 @@
             display: block;
             font-size: 13px;
             font-weight: bold;
-            color: #fff0d9;
+            color: #f0f7f4;
             margin: 17px 0 7px;
         }
         select, input:not([type=checkbox]) {
             display: block;
             width: 100%;
             min-height: 46px;
-            border: 1px solid #a17bb2;
-            background: #352040;
+            border: 1px solid #3a86a8;
+            background: #081c36;
             border-radius: 9px;
             padding: 10px 13px;
-            color: #fff3e5;
+            color: #f4f9f9;
         }
         select:focus, input:focus, button:focus-visible {
-            outline: 3px solid #ffc397;
+            outline: 3px solid #2ec4b6;
             outline-offset: 2px;
         }
         .two-fields {
@@ -232,29 +235,29 @@
         .check input {
             width: 17px;
             height: 17px;
-            accent-color: #ffc397;
+            accent-color: #2ec4b6;
         }
         .primary, .outline {
             border-radius: 10px;
             padding: 12px 19px;
             font-size: 14px;
             font-weight: bold;
-            border: 1px solid #b28cc2;
+            border: 1px solid #48cae4;
         }
         .primary {
-            background: #78418f;
-            color: #fff3e5;
+            background: #14746f;
+            color: #f4f9f9;
         }
         .primary:hover {
-            background: #633477;
+            background: #0f5c58;
         }
         .outline {
-            background: #624075;
-            color: #fff0d9;
-            border-color: #b28cc2;
+            background: #163a66;
+            color: #f0f7f4;
+            border-color: #3a86a8;
         }
         .outline:hover {
-            background: #79518e;
+            background: #1f4e85;
         }
         .settings .primary {
             width: 100%;
@@ -262,7 +265,7 @@
         }
         .status {
             font-size: 12px;
-            color: #ead9ed;
+            color: #d6e8f2;
             margin: 13px 0 0;
         }
 
@@ -273,29 +276,29 @@
             gap: 14px;
         }
         .metric {
-            background: #654078;
-            border: 1px solid #9973aa;
+            background: #143863;
+            border: 1px solid #2a6f97;
             border-radius: 14px;
             padding: 20px 14px;
         }
         .metric strong {
             display: block;
             font-size: 31px;
-            color: #ffd0a9;
+            color: #64dfdf;
             line-height: 1.2;
         }
         .metric span {
             display: block;
             font-size: 12px;
-            color: #ead9ed;
+            color: #d6e8f2;
             margin-top: 8px;
         }
         .info {
             margin-top: 26px;
             padding: 23px;
             border-radius: 14px;
-            background: #603a55;
-            border: 1px solid #a57691;
+            background: #0d3b46;
+            border: 1px solid #2c7da0;
         }
         .info h3 {
             margin: 0 0 8px;
@@ -303,7 +306,7 @@
         }
         .info p {
             margin: 0;
-            color: #ead9ed;
+            color: #d6e8f2;
             font-size: 14px;
         }
         .actions {
@@ -327,18 +330,18 @@
             gap: 7px;
             padding: 20px;
             border-radius: 13px;
-            background: #59366d;
-            border: 1px solid #9470a3;
+            background: #13315c;
+            border: 1px solid #2a6f97;
             color: var(--text);
         }
         .topic-card:hover {
-            background: #704688;
-            border-color: #c79ad6;
+            background: #1a437a;
+            border-color: #48cae4;
         }
         .topic-number {
             font-size: 12px;
             font-weight: bold;
-            color: #ffd0a9;
+            color: #64dfdf;
         }
         .topic-card strong {
             font-size: 16px;
@@ -348,7 +351,7 @@
             color: var(--muted);
         }
         .topic-card .topic-link {
-            color: #ffd0a9 !important;
+            color: #64dfdf !important;
             font-weight: bold;
             margin-top: 5px;
         }
@@ -376,14 +379,14 @@
         .placeholder {
             text-align: center;
             padding: 65px 20px;
-            background: #3b2449;
-            border: 1px dashed #a17bb2;
+            background: #0a213d;
+            border: 1px dashed #3a86a8;
             border-radius: 13px;
-            color: #ead9ed;
+            color: #d6e8f2;
         }
         .test-meta {
             padding: 15px 0;
-            border-bottom: 2px solid #805d90;
+            border-bottom: 2px solid var(--line);
             margin-bottom: 12px;
             font-size: 14px;
         }
@@ -392,7 +395,7 @@
         }
         .question {
             padding: 18px 0;
-            border-bottom: 1px solid #805d90;
+            border-bottom: 1px solid var(--line);
             break-inside: avoid;
         }
         .question p {
@@ -401,25 +404,25 @@
         }
         .question-label {
             font-size: 12px;
-            color: #ead9ed;
+            color: #b8d0e0;
         }
         .point-label {
             font-size: 12px;
-            color: #ead9ed;
+            color: #b8d0e0;
         }
         .answer-space {
             height: 55px;
-            border-bottom: 1px dotted #a17bb2;
+            border-bottom: 1px dotted #3a86a8;
         }
         .key-row {
             padding: 13px 0;
-            border-bottom: 1px solid #805d90;
+            border-bottom: 1px solid var(--line);
             break-inside: avoid;
         }
         footer {
             text-align: center;
             padding: 30px;
-            color: #ead9ed;
+            color: #b8d0e0;
             font-size: 12px;
         }
 
@@ -427,27 +430,27 @@
         .student-work {
             margin-top: 14px;
             padding: 14px;
-            border: 1px solid #9470a3;
+            border: 1px solid #2a6f97;
             border-radius: 12px;
-            background: #59366d;
+            background: #13315c;
         }
         .student-work label {
             display: block;
             font-weight: 650;
             margin-bottom: 8px;
-            color: #fff0d9;
+            color: #f0f7f4;
         }
         .student-answer {
             width: 100%;
             box-sizing: border-box;
             min-height: 85px;
             padding: 12px;
-            border: 1px solid #a17bb2;
+            border: 1px solid #3a86a8;
             border-radius: 8px;
-            background: #352040;
+            background: #081c36;
             font: inherit;
             resize: vertical;
-            color: #fff3e5;
+            color: #f4f9f9;
         }
         .student-controls {
             display: flex;
@@ -461,34 +464,34 @@
             border-radius: 8px;
             padding: 9px 13px;
             cursor: pointer;
-            background: #78418f;
-            color: #fff3e5;
+            background: #14746f;
+            color: #f4f9f9;
             font: inherit;
             font-weight: 600;
         }
         .student-controls .ask-question {
-            background: #994b69;
+            background: #1d6f8a;
         }
         .answer-feedback {
             margin-top: 9px;
             font-weight: 600;
         }
         .answer-feedback.correct {
-            color: #ffe0a3;
+            color: #80ffdb;
         }
         .answer-feedback.incorrect {
-            color: #ffb6c5;
+            color: #ff9f9f;
         }
         .chat-panel {
             margin-top: 22px;
             padding: 20px;
-            border: 1px solid #9470a3;
+            border: 1px solid #2a6f97;
             border-radius: 14px;
-            background: #482d58;
+            background: #0e2a4d;
         }
         .chat-panel h3 {
             margin: 0 0 6px;
-            color: #fff0d9;
+            color: #f0f7f4;
         }
         .chat-panel p {
             margin: 0 0 12px;
@@ -496,8 +499,8 @@
         .chat-history {
             max-height: 400px;
             overflow: auto;
-            background: #352040;
-            border: 1px solid #805d90;
+            background: #081c36;
+            border: 1px solid var(--line);
             border-radius: 10px;
             padding: 12px;
             min-height: 75px;
@@ -509,22 +512,22 @@
             padding: 11px;
             margin: 7px 0;
             border-radius: 9px;
-            background: #654078;
+            background: #143863;
         }
         .chat-message.student {
-            background: #784659;
+            background: #0d4a54;
         }
         .chat-question,
         .chat-input {
             width: 100%;
             box-sizing: border-box;
-            border: 1px solid #a17bb2;
+            border: 1px solid #3a86a8;
             border-radius: 8px;
             padding: 10px;
             font: inherit;
             margin-bottom: 9px;
-            background: #352040;
-            color: #fff3e5;
+            background: #081c36;
+            color: #f4f9f9;
         }
 
         /* Responsive & Print */
