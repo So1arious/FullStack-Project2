@@ -1759,6 +1759,7 @@
         return String(value)
             .toLowerCase()
             .replace(/\s+/g, '')
+            .replace(/\.+$/, '') // Ignore trailing period
             .replace(/[−–]/g, '-')
             .replace(/×/g, '*')
             .replace(/÷/g, '/')
@@ -1783,8 +1784,15 @@
         if (a === b) return true;
 
         const assignment = b.match(/^[a-z]=(.+)$/);
-        const x = numericAnswer(given);
-        const y = numericAnswer(assignment ? assignment[1] : expected);
+        const givenAssignment = a.match(/^([a-z])=(.+)$/);
+
+        // Added flexibility to the answer    
+        if (assignment && (!givenAssignment || givenAssignment[1] !== assignment[1])) {
+            return false;
+        }
+
+        const x = numericAnswer(givenAssignment ? givenAssignment[2] : a);
+        const y = numericAnswer(assignment ? assignment[2] : b);
 
         return (
             x !== null &&
