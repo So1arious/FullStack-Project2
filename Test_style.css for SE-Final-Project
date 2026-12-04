@@ -90,11 +90,11 @@ button:hover {
 /* ---------- 5. TABLES (admin + cart) ---------- */
 table {
 }
- 
-th {
-}
- 
-td {
+/* meant for text of summary box */ 
+th, td {
+   border-bottom: 1px solid #ccc;
+   padding: 10px;
+   text-align: left;
 }
  
 tr:hover {
@@ -169,7 +169,7 @@ tr:hover {
 }
 
 .cart-checkout-box {
-  max-width: 250px;
+  max-width: 300px;
   padding: 10px;
   background-color: #ffffff;
   border: 1px solid #000;
