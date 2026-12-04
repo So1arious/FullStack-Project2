@@ -168,7 +168,13 @@ tr:hover {
   margin-bottom: 20px;
 }
  
-.cart-page table {
+.cart-summary-box {
+  max-width: 250px;
+  padding: 16px;
+  background-color: #ffffff;
+  border: 1px solid #000;
+  border-radius: 10px;
+  margin-bottom: 20px;
 }
  
 .cart-page .total {
