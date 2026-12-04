@@ -1,0 +1,171 @@
+Style
+ · CSS
+/* =========================================================
+   style.css - shared stylesheet for shop.php, admin.php, cart.php
+   Link in every page's <head>:
+   <link rel="stylesheet" href="style.css">
+   ========================================================= */
+ 
+ 
+/* ---------- 1. VARIABLES (colors, fonts, spacing) ---------- */
+:root {
+    /* Text */
+    --primary-color: #2c3e50;
+    /* Secondary Text color */
+    --accent-color: #e67e22;
+    --background-color: #ffc890;
+    --font-main: Arial, sans-serif;
+    --spacing: 20px;
+}
+ 
+ 
+/* ---------- 2. BASE / RESET ---------- */
+* {
+}
+ 
+body {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  font-family: var(--font-main);
+  padding: var(--spacing);
+}
+/* ---------- 3. NAVIGATION BAR (all pages) ---------- */ 
+.nav a {
+  color: var(--primary-color);
+  margin-right: var(--spacing);
+  text-decoration: none;
+}
+ 
+.nav a:hover {
+  color: var(--accent-color);
+}
+/* Title */
+.intro-box {
+  max-width: 125px;
+  background-color: #ffe8cc; 
+  border: 1px solid #000;
+  border-radius: 10px;
+  padding: 15px 25px;
+  margin-bottom: 20px;
+} 
+/* Header for link to other pages */
+.header-box {
+  max-width: 125px;
+  background-color: #ff9d27;
+  border: 1px solid #000;
+  border-radius: 10px;
+  padding: 15px 30px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+.header-box a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+  margin-right: 18px;
+}
+/* ---------- 4. FORMS (all pages) ---------- */
+form {
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  font-family: var(--font-main);
+  padding: var(--spacing);
+}
+ 
+input[type="text"],
+input[type="number"],
+input[type="password"],
+textarea,
+select {
+}
+ 
+input[type="submit"],
+button {
+}
+ 
+input[type="submit"]:hover,
+button:hover {
+}
+ 
+ 
+/* ---------- 5. TABLES (admin + cart) ---------- */
+table {
+}
+ 
+th {
+}
+ 
+td {
+}
+ 
+tr:hover {
+}
+ 
+ 
+/* ---------- 6. MESSAGES (all pages) ---------- */
+.error {
+}
+ 
+.success {
+}
+ 
+.out-of-stock {
+}
+ 
+ 
+/* =========================================================
+   PAGE-SPECIFIC STYLES
+   Add the matching class to each page's <body>, e.g.
+   <body class="shop-page">
+   ========================================================= */
+ 
+ 
+/* ---------- SHOP PAGE (shop.php) ---------- */
+.shop-page {
+  font-family: var(--font-main);
+  background-color: var(--background-color);
+  color: var(--primary-color);
+  padding: var(--spacing);
+}
+ 
+.shop-page .product-card {
+  max-width: 250px;
+  padding: 16px;
+  
+}
+ 
+.shop-page .product img {
+}
+ 
+.shop-page .product h3 {
+}
+ 
+.shop-page .product p {
+}
+ 
+ 
+/* ---------- ADMIN PAGE (admin.php) ---------- */
+.admin-page {
+}
+ 
+.admin-page table {
+}
+ 
+.admin-page form {
+}
+ 
+ 
+/* ---------- CART PAGE (cart.php) ---------- */
+.cart-page {
+}
+ 
+.cart-page table {
+}
+ 
+.cart-page .total {
+}
+ 
+.cart-page .checkout-btn {
+}
