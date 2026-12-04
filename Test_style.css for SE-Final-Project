@@ -120,7 +120,7 @@ tr:hover {
  
  
 /* ---------- SHOP PAGE (shop.php) ---------- */
-.shop-page, .admin-page  {
+.shop-page, .cart-page {
   font-family: var(--font-main);
   background-color: var(--background-color);
   color: var(--primary-color);
