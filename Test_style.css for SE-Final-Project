@@ -159,18 +159,18 @@ tr:hover {
  
  
 /* ---------- CART PAGE (cart.php) ---------- */
-.cart-checkout-box {
-  max-width: 250px;
+.cart-summary-box {
+  max-width: 500px;
   padding: 16px;
   background-color: #ffffff;
   border: 1px solid #000;
   border-radius: 10px;
   margin-bottom: 20px;
 }
- 
-.cart-summary-box {
+
+.cart-checkout-box {
   max-width: 250px;
-  padding: 16px;
+  padding: 10px;
   background-color: #ffffff;
   border: 1px solid #000;
   border-radius: 10px;
