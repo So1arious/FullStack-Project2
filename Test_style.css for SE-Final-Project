@@ -136,6 +136,7 @@ tr:hover {
   border-radius: 10px;
   margin-bottom: 20px;
   display: inline-flex;
+  flex-direction: column;
   justify-content: space-between;
   vertical-align: top;
 }
