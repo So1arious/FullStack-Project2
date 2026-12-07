@@ -146,6 +146,12 @@ tr:hover {
   margin-bottom: 10px;
 
 }
+
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
  
 .shop-page .product h3 {
 }
