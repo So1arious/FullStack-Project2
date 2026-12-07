@@ -135,8 +135,9 @@ tr:hover {
   border: 1px solid #000;
   border-radius: 10px;
   margin-bottom: 20px;
-  display: flex;
-  flex-direction:column;
+  display: inline-flex;
+  justify-content: space-between;
+  vertical-align: top;
 }
  
 .product img {
@@ -147,12 +148,6 @@ tr:hover {
   border-radius: 6px;
   margin-bottom: 10px;
 
-}
-
-.product-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 20px;
 }
  
 .shop-page .product h3 {
