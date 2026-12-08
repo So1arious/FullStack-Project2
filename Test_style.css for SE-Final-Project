@@ -1,11 +1,3 @@
-/* =========================================================
-   style.css - shared stylesheet for shop.php, admin.php, cart.php
-   Link in every page's <head>:
-   <link rel="stylesheet" href="style.css">
-   ========================================================= */
- 
- 
-/* ---------- 1. VARIABLES (colors, fonts, spacing) ---------- */
 :root {
     /* Text */
     --primary-color: #2c3e50;
@@ -15,9 +7,7 @@
     --font-main: Arial, sans-serif;
     --spacing: 20px;
 }
- 
- 
-/* ---------- 2. BASE / RESET ---------- */
+
 * {
     box-sizing: border-box;
 }
@@ -28,8 +18,7 @@ body {
   font-family: var(--font-main);
   padding: var(--spacing);
 }
- 
-/* ---------- 3. NAVIGATION BAR (all pages) ---------- */ 
+
 .nav,
 .header-box {
   background-color: #ff9d27;
@@ -63,8 +52,7 @@ body {
   padding: 15px 25px;
   margin-bottom: 20px;
 } 
- 
-/* ---------- 4. FORMS (all pages) ---------- */
+
 form {
   color: var(--primary-color);
   font-family: var(--font-main);
@@ -86,8 +74,6 @@ input[type="submit"]:hover,
 button:hover {
 }
  
- 
-/* ---------- 5. TABLES (admin + cart) ---------- */
 table {
 }
 /* meant for text of summary box */ 
@@ -99,27 +85,7 @@ th, td {
  
 tr:hover {
 }
- 
- 
-/* ---------- 6. MESSAGES (all pages) ---------- */
-.error {
-}
- 
-.success {
-}
- 
-.out-of-stock {
-}
- 
- 
-/* =========================================================
-   PAGE-SPECIFIC STYLES
-   Add the matching class to each page's <body>, e.g.
-   <body class="shop-page">
-   ========================================================= */
- 
- 
-/* ---------- SHOP PAGE (shop.php) ---------- */
+
 .shop-page, .cart-page {
   font-family: var(--font-main);
   background-color: var(--background-color);
@@ -157,8 +123,6 @@ tr:hover {
 .shop-page .product p {
 }
  
- 
-/* ---------- ADMIN PAGE (admin.php) ---------- */
 .admin-page {
 }
  
@@ -168,8 +132,6 @@ tr:hover {
 .admin-page form {
 }
  
- 
-/* ---------- CART PAGE (cart.php) ---------- */
 .cart-summary-box {
   max-width: 500px;
   padding: 16px;
